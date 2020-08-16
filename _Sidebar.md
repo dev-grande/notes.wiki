@@ -1,6 +1,8 @@
-[[frontend]]
+## frontend
+* [[readme|frontend]]
 
-[[backend]]
+## backend
+* [[readme|backend]]
 
 ## questions
 * [[frontend|questions-frontend]]
