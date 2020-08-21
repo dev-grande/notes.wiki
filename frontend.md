@@ -6,7 +6,7 @@
 
 ## Background
 
-Div Graphs is a web application that helps visualize and understand investment portfolio data using imported transactions data. You can upload your transaction data and the data will be visualized right away under the dashboard page. Your current stocks owned, dividend earnings history and overall portfolio information are shown on this page. The frontend part of this project was developed with with React, Redux, Javascript, and Docker.
+Div Graphs is a web application that helps you visualize and comprehend your investment portfolio using imported transaction data.  Upon creating an account, you can upload your transaction data through .csv files and view the visualized data on the dashboard page. Your current stocks owned, dividend earnings history and overall portfolio information are shown on this page. The frontend part of this project was developed with with React, Redux, Javascript, and Docker.
 
 ---
 
@@ -45,13 +45,18 @@ Div Graphs is a web application that helps visualize and understand investment p
 <br />
 
 ### Overview of transaction data [Dashboard Page]
+<br />
+
+- After importing your transaction data, a visualization and overview of the transactions can be seen below in the Dashboard Page.  
 <p align="left">
-  <img src="https://drive.google.com/uc?export=view&id=1Nf_3mpI8K8UWGHu-e8-_SBF67hVWpnjA" height="700">
+  <img src="https://drive.google.com/uc?export=view&id=1Nf_3mpI8K8UWGHu-e8-_SBF67hVWpnjA" height="650">
 </p>
 
 <br />
 
 ### View transactions and export data [Reports Page]
+<br /> 
+- The reports page shows the data in table form, in which each table has the option to be exported into a .csv file.
 <p align="left">
   <img src="https://drive.google.com/uc?export=view&id=1ngco-o0Pj2OcjTdpksrZgBGg3SwC5UQL" height="400">
 </p>
