@@ -30,10 +30,10 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 </p>
 <br /><br />
 
-**Settings Page > Data Import and Edit**
+**[Settings Page]  -  Data Import and Edit**
 <br />
 
-  - Using the .csv file that you downloaded from Ameritrade, you can import the file under "DATA IMPORT" by:
+  - Using the .csv file that you downloaded from Ameritrade, you can import the file under "DATA IMPORT" by either:
       - Click and selecting the file 
       - Drag and dropping the file
   - Once uploaded, the years corresponding to the file should show in the "EDIT DATA" section.
@@ -55,7 +55,9 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 <br />
 
 ### View transactions and export data [Reports Page]
+
 <br /> 
+
 - The reports page shows the data in table form, in which each table has the option to be exported into a .csv file.
 <p align="left">
   <img src="https://drive.google.com/uc?export=view&id=1ngco-o0Pj2OcjTdpksrZgBGg3SwC5UQL" height="400">
