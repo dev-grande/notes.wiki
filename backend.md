@@ -23,11 +23,13 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 
 <br />
 
-### Routes
+### Node JS Server Routes
 > By default the server is running on http://localhost:4000
 
 **Users route** (queries the users table)
+
    - GET http://localhost:4000/users/
+
      - Gets all users data.
    - GET http://localhost:4000/users/:id
      - Gets specific users with the id from the url parameter (id).
