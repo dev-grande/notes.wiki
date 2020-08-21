@@ -15,13 +15,30 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 > By default the server is running on http://localhost:4000
 - Users route
    - GET http://localhost:4000/users/
+     - Gets all users data.
+   - GET http://localhost:4000/users/:id
+     - Gets specific users with the id from the url parameter (id).
    - POST http://localhost:4000/users/register
+     - Request body consists of { firstName, lastName, username, password }, which is inserted as a new users into the users table.
    - POST http://localhost:4000/users/authenticate
+     - Request body consists of { username, password }.  The username and password is queried and if a result if found, a JWT token is generated and sent back.
    - DELETE http://localhost:4000/users/:id
+     - Using the id provided in the url id parameter, the user with that ID is deleted.
 - Data route
-   - GET http://localhost:4000/data/upload
-   - GET http://localhost:4000/data/upload
-   - GET http://localhost:4000/data/upload
+   - POST http://localhost:4000/data/upload
+   - GET http://localhost:4000/data/years/:id
+   - DELETE http://localhost:4000/data/delete
+   - GET http://localhost:4000/data/dashboard/:id
+   - GET http://localhost:4000/data/reports/:id
+   - POST http://localhost:4000/data/dividend
+
+<br />
+
+**PSQL Database Table Structure**
+<p align="left">
+  <img src="https://drive.google.com/uc?export=view&id=1zHD-fIz4oyTfp0gYaf1cH67tg26iTKIi/" height="650">
+</p>
+
 
 
 ---
