@@ -1,15 +1,17 @@
-## Login Flow
-
 > The login flow starts on the "Login" page, where you can redirect to the "Register" page if you need to create an account.  Below are two diagrams that show the login and register process.
 
 ### Login Process
+
+<p align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1mySNUOzue6mm3x7HBQYOpS-KzpjtiFRw">
+</p>
 
 - **Login Page**
     - On the Login Page component is and input box that takes in your username, password that on submit calls the login function of the userService helper.
 - **Reducers**
     - The User Reducer login function calls User Service login function and handles whether the call is a success or error:
-        - Upon successful authentification, the Browser history path is updated to "/" ("/dashboard"), which triggers the listener in the Appcomponent to switch the current page to the Dashboard page. 
-        - An unsuccessful authentification will send and alert to the Alert Reducer, which should trigger and alert message to show in the root <App> component
+        - Upon successful authentication, the Browser history path is updated to "/" ("/dashboard"), which triggers the listener in the App component to switch the current page to the Dashboard page. 
+        - An unsuccessful authentication will send and alert to the Alert Reducer, which should trigger and alert message to show in the root <App> component
     - The Alert Reducer updates an alert in the App component upon update with an error
 - **User Service**
     - The User Service login function fetch POST call to the backend.
@@ -20,10 +22,12 @@
 
 ### Register Process
 
-
+<p align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1jynxTei0PnP-MfWznFamxhmchOSZbdPD">
+</p>
 
 - **Register Page**
-    - On the Register Page component is and form input that takes in your name, username and password. On supbmit it calls  that calls the register function of the userService helper.
+    - On the Register Page component is and form input that takes in your name, username and password. On submit it calls  that calls the register function of the userService helper.
 - **Reducers**
     - The User Reducer register function calls User Service register function and handles whether the call is a success or error:
         - Upon successful registration, the Browser history path is updated to "/login", which triggers the listener in the App component to switch the current page to the Login page so the user can login with their newly made account. 
