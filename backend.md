@@ -12,7 +12,7 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 
 ## Usage
 
-**PSQL Database Table Structure**
+### PSQL Database Table Structure
 
 <p align="left">
   <img src="https://drive.google.com/uc?export=view&id=1zHD-fIz4oyTfp0gYaf1cH67tg26iTKIi">
@@ -23,9 +23,10 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 
 <br />
 
-**Routes**
+### Routes
 > By default the server is running on http://localhost:4000
-- Users route (queries the users table)
+
+**Users route** (queries the users table)
    - GET http://localhost:4000/users/
      - Gets all users data.
    - GET http://localhost:4000/users/:id
@@ -39,7 +40,7 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 
 <br />
 
-- Data route  (queries the raw_data) table
+**Data route** (queries the raw_data table)
 > All of the routes below need a JWT token in the header that corresponds to a verified users from /users/authenticate.
    - POST http://localhost:4000/data/upload
      - Inserts raw_data entries from request.body.upload_data parameter.
