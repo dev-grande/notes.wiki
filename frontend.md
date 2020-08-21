@@ -8,34 +8,27 @@ Div Graphs is a web application that helps visualize and understand investment p
 
 ## usage
 
-* Register and Login
+> Register and Login
 <p align="center">
   <img src="https://drive.google.com/uc?export=view&id=1UIw0fZGlRGl7YWP6r5bFiNLnuSxrTXm7" height="600">
 </p>
 
 
-* Import CSV transaction data from TD Ameritrade [Settings Page]
+> Import CSV transaction data from TD Ameritrade [Settings Page]
+<p align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1_lhrSOvZsH3gorflFFKG4oLMu2DSkVjo" height="400">
+</p>
+- Export your transaction data by year using the Download feature under your TD Ameritrade History and Statements.
+
 <p align="center">
   <img src="https://drive.google.com/uc?export=view&id=1wtv_SeVxREdbrc2EBAg-nCt5mUj7UKmk" height="600">
 </p>
 
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=19U1GvwZ5fUqBkF4pY0SXbCZwrx-TFn28" height="600">
-</p>
-- Export your transaction data by year using the Download feature under your Ameritrade transaction history.
 
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=12AswPcaNw2ZtZq2roJzduShL2bnw3F9k" height="600">
-</p>
-
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1o14xFnKFoT1LXM0ZnVNIYgniJNRjjmwE" height="600">
-</p>
-
-* Dashboard Page
+> Dashboard Page
 
 
-* Reports Page
+> Reports Page
 
 ## development
 
