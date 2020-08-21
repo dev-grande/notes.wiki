@@ -45,7 +45,6 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 <br />
 
 ### Overview of transaction data [Dashboard Page]
-<br />
 
 - After importing your transaction data, a visualization and overview of the transactions can be seen below in the Dashboard Page.  
 <p align="left">
@@ -55,8 +54,6 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 <br />
 
 ### View transactions and export data [Reports Page]
-
-<br /> 
 
 - The reports page shows the data in table form, in which each table has the option to be exported into a .csv file.
 <p align="left">
