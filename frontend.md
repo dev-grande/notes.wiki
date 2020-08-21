@@ -2,37 +2,67 @@
   <img src="https://drive.google.com/uc?export=view&id=1z9_X5uvEfuPqrVxRbAWlLlviN9PdhcCp">
 </p>
 
-## background
+---
+
+## Background
 
 Div Graphs is a web application that helps visualize and understand investment portfolio data using imported transactions data. You can upload your transaction data and the data will be visualized right away under the dashboard page. Your current stocks owned, dividend earnings history and overall portfolio information are shown on this page. The frontend part of this project was developed with with React, Redux, Javascript, and Docker.
 
-## usage
+---
 
-> Register and Login
-<p align="center">
+## Usage
+
+### Register and Login
+<p align="left">
   <img src="https://drive.google.com/uc?export=view&id=1UIw0fZGlRGl7YWP6r5bFiNLnuSxrTXm7" height="600">
 </p>
+  
+<br />
 
+### Import CSV transaction data from TD Ameritrade [Settings Page]
 
-> Import CSV transaction data from TD Ameritrade [Settings Page]
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1_lhrSOvZsH3gorflFFKG4oLMu2DSkVjo" height="400">
+<br />
+
+**TD Ameritrade download CSV**
+* Export your transaction data by year to a .csv using the 'Download' feature under your TD Ameritrade History and Statements.
+<p align="left">
+  <img src="https://drive.google.com/uc?export=view&id=1_lhrSOvZsH3gorflFFKG4oLMu2DSkVjo" height="370">
 </p>
-- Export your transaction data by year using the Download feature under your TD Ameritrade History and Statements.
+<br /><br />
 
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1wtv_SeVxREdbrc2EBAg-nCt5mUj7UKmk" height="600">
+**Settings Page > Data Import and Edit**
+<br />
+
+  - Using the .csv file that you downloaded from Ameritrade, you can import the file under "DATA IMPORT" by:
+      - Click and selecting the file 
+      - Drag and dropping the file
+  - Once uploaded, the years corresponding to the file should show in the "EDIT DATA" section.
+
+<p align="left">
+  <img src="https://drive.google.com/uc?export=view&id=1ev172uFsCBz3D410qfo8W5Gjha85A67Y" height="600">
 </p>
 
+<br />
 
-> Dashboard Page
+### Overview of transaction data [Dashboard Page]
+<p align="left">
+  <img src="https://drive.google.com/uc?export=view&id=1Nf_3mpI8K8UWGHu-e8-_SBF67hVWpnjA" height="700">
+</p>
 
+<br />
 
-> Reports Page
+### View transactions and export data [Reports Page]
+<p align="left">
+  <img src="https://drive.google.com/uc?export=view&id=1ngco-o0Pj2OcjTdpksrZgBGg3SwC5UQL" height="400">
+</p>
 
-## development
+<br />
 
-**Setup Locally**
+---
+
+## Development
+
+### Setup Locally
 
 > Make sure backend image and container is running first.
 
