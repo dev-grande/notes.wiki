@@ -38,6 +38,7 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 * `node`
 * `yarn`
 * `docker`
+* `docker-compose`
 * `lerna`
 * `psql`
 
@@ -54,7 +55,8 @@ lerna bootstrap
 ```
 * Start project:
 ```sh
-...
+npm run dkcu:db
+lerna run start
 ```
 
 ## Usage
