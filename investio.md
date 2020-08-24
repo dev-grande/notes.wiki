@@ -2,11 +2,10 @@
   <img src="https://drive.google.com/uc?export=view&id=1z9_X5uvEfuPqrVxRbAWlLlviN9PdhcCp">
 </p>
 
----
-
 ## Table of Contents
 
 * [Background](#background)
+* [Development](#development)
 
 ## Background
 
@@ -17,6 +16,27 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 **Backend**
 
 Div Graphs is a web application that helps you visualize and comprehend your investment portfolio using imported transaction data. Through the UI, the user uploads transaction data, which is sent to the NodeJS server and is then handled and stored in the PSQL database. PSQL commands are used to pull certain parts of the data to be displayed in the frontend.  The IEX Trading API was used to get the most recent open and close price for stocks. The backend part of this project was developed with with Node JS, Javascript, PSQL and Docker.
+
+## Development
+
+### Setup Locally
+
+> Make sure backend image and container is running first.
+
+* Install [docker](https://www.docker.com/get-started) dependency
+* Clone the frontend repo to your local machine:
+```sh
+git clone git@github.com:invest-io/frontend.git
+```
+* Build and run image in the frontend directory:
+```sh
+# build image
+docker build -t docker.pkg.github.com/invest-io/frontend/frontend:latest .
+# run image
+docker run --name=test -p 80:80 -td docker.pkg.github.com/invest-io/frontend/frontend:latest
+```
+
+* Application is now running on localhost:  `http://localhost/`
 
 ## Usage
 
@@ -69,26 +89,3 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 </p>
 
 <br />
-
----
-
-## Development
-
-### Setup Locally
-
-> Make sure backend image and container is running first.
-
-* Install [docker](https://www.docker.com/get-started) dependency
-* Clone the frontend repo to your local machine:
-```sh
-git clone git@github.com:invest-io/frontend.git
-```
-* Build and run image in the frontend directory:
-```sh
-# build image
-docker build -t docker.pkg.github.com/invest-io/frontend/frontend:latest .
-# run image
-docker run --name=test -p 80:80 -td docker.pkg.github.com/invest-io/frontend/frontend:latest
-```
-
-* Application is now running on localhost:  `http://localhost/`
