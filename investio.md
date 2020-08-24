@@ -5,6 +5,9 @@
 ## Table of Contents
 
 * [Background](#background)
+  * TODO - flow diagram
+  * frontend
+  * backend
 * [Development](#development)
 * [Usage](#usage)
   * [Register and Login](#register-and-login)
