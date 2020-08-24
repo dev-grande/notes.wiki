@@ -51,10 +51,6 @@ git clone git@github.com:invest-io/frontend.git
 cd frontend
 lerna bootstrap
 ```
-* Start database:
-```sh
-...
-```
 * Start project:
 ```sh
 ...
