@@ -6,6 +6,7 @@
 
 * [Background](#background)
   * TODO - flow diagram
+  * TODO - tech stack
   * frontend
   * backend
 * [Development](#development)
