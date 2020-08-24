@@ -1,9 +1,7 @@
 ## investio
-* [[readme|frontend]]
+* [[frontend|frontend]]
+* [[backend|backend]]
 * [[login-flow|login-flow]]
-
-## backend
-* [[readme|backend]]
 
 ## questions
 * [[frontend|questions-frontend]]
