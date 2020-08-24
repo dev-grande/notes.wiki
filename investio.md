@@ -32,24 +32,33 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 
 ## Development
 
-### Setup Locally
+### Local Dependencies
 
-> Make sure backend image and container is running first.
+* `node`
+* `yarn`
+* `docker`
+* `lerna`
+* `psql`
 
-* Install [docker](https://www.docker.com/get-started) dependency
-* Clone the frontend repo to your local machine:
+### Setup
+
+* Clone repo to your local machine:
 ```sh
 git clone git@github.com:invest-io/frontend.git
 ```
-* Build and run image in the frontend directory:
+* Bootstrap project:
 ```sh
-# build image
-docker build -t docker.pkg.github.com/invest-io/frontend/frontend:latest .
-# run image
-docker run --name=test -p 80:80 -td docker.pkg.github.com/invest-io/frontend/frontend:latest
+cd frontend
+lerna bootstrap
 ```
-
-* Application is now running on localhost:  `http://localhost/`
+* Start database:
+```sh
+...
+```
+* Start project:
+```sh
+...
+```
 
 ## Usage
 
