@@ -1,5 +1,5 @@
 <p align="center"> 
-  <img src="https://drive.google.com/uc?export=view&id=1z9_X5uvEfuPqrVxRbAWlLlviN9PdhcCp" alt="insight_chaos_exp_one" width="300px"/>
+  <img src="https://drive.google.com/uc?export=view&id=1z9_X5uvEfuPqrVxRbAWlLlviN9PdhcCp" alt="div_graphs" width="300px"/>
 </p>
 
 ## Table of Contents
