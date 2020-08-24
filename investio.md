@@ -6,6 +6,7 @@
 
 * [Background](#background)
 * [Development](#development)
+* [Usage](#usage)
 
 ## Background
 
