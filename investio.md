@@ -7,6 +7,8 @@
 * [Background](#background)
 * [Development](#development)
 * [Usage](#usage)
+* [Features](#features)
+  * [Login Flow](#login-flow)
 
 ## Background
 
