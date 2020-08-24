@@ -46,11 +46,11 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 
 * Clone repo to your local machine:
 ```sh
-git clone git@github.com:invest-io/frontend.git
+git clone git@github.com:invest-io/investio.git
 ```
 * Bootstrap project:
 ```sh
-cd frontend
+cd investio
 lerna bootstrap
 ```
 * Start project:
