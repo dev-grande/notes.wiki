@@ -20,6 +20,9 @@
   * Node JS Server Routes
 * [Features](#features)
   * [Login Flow](#login-flow)
+* [GCloud VM Setup](#vm)
+  * HTTP
+  * HTTPS
 
 ## Background
 
@@ -211,3 +214,30 @@ The login flow starts on the "Login" page, where you can redirect to the "Regist
             - Otherwise the user is added to the database and a success status is returned.
 
 ---
+
+## GCloud VM Setup
+### Initial Setup
+#### SSH into VM using the VM "Open in browser window" option 
+  > Compute Engine > VM instances > Select Instance > Connect SSH using "Open in browser window"
+
+#### Follow instructions from [Development](#development) section to set up machine
+> In addition download the following dependences
+* `git`
+* `mkcert`
+
+### HTTP and HTTPS Setup
+
+* Setup your ssl certificates in the /nginx/certs folder using mkcert
+```sh
+cd /nginx/certs
+mkcert -install
+mkcert localhost
+```
+
+* Run docker application using docker compose
+```sh
+# start
+docker-compose -f docker-compose.yml up --build -d
+# stop
+docker-compose -f docker-compose.yml down -v --rmi local
+```
