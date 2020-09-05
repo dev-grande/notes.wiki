@@ -5,10 +5,10 @@
 ## Table of Contents
 
 * [Background](#background)
-  * TODO - flow diagram
   * TODO - tech stack
   * frontend
   * backend
+  * flow diagram
 * [Development](#development)
 * [Usage](#usage)
   * [Register and Login](#register-and-login)
@@ -33,6 +33,12 @@ Div Graphs is a web application that helps you visualize and comprehend your inv
 **Backend**
 
 Div Graphs is a web application that helps you visualize and comprehend your investment portfolio using imported transaction data. Through the UI, the user uploads transaction data, which is sent to the NodeJS server and is then handled and stored in the PSQL database. PSQL commands are used to pull certain parts of the data to be displayed in the frontend.  The IEX Trading API was used to get the most recent open and close price for stocks. The backend part of this project was developed with with Node JS, Javascript, PSQL and Docker.
+
+
+<p align="center"> 
+  <h3>Flow Diagram</h3>
+  <img src="https://drive.google.com/uc?export=view&id=13bRan_InKjETPpcZnZLkGzu6lg3oKm3-" alt="div_graphs" width="800px"/>
+</p>
 
 ## Development
 
