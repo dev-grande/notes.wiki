@@ -5,7 +5,7 @@
 * [[features|investio#features]]
 
 ## sandbox
-* frontend-starter
+* [[frontend-starter|sandbox-frontend-starter]]
 
 ## questions
 * [[frontend|questions-frontend]]
