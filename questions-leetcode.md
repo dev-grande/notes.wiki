@@ -1,6 +1,7 @@
 #...
 
 ## 09/06/2020 Arrays / Strings
+### repository: job_prep/leetcode/strings_arrays
   - [e_best_stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
   - [e_max_subarray](https://leetcode.com/problems/maximum-subarray/)
   - [m_longest_palindrome](https://leetcode.com/problems/longest-palindromic-substring/)
@@ -18,6 +19,7 @@
   - [m_3sum](https://leetcode.com/problems/3sum/)
 
 ## 09/13/2020 Linked List / Tree
+### repository: job_prep/leetcode/linked_lists_and_trees
   - [e_reverse_ll](https://leetcode.com/problems/reverse-linked-list/)
   - [e_palindrome_ll](https://leetcode.com/problems/palindrome-linked-list/)
   - [e_merge_ll](https://leetcode.com/problems/merge-two-sorted-lists/)
