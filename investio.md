@@ -93,6 +93,11 @@ cd ../frontend  # specify the host of your backend in the build arg [BACKEND_HOS
 docker build --build-arg BACKEND_HOST=0.0.0.0 -t docker.pkg.github.com/dev-grande/investio/investio-frontend:latest .
 ```
 
+* Generate ssl certificates
+```sh
+cd packages/scripts  # from root investio directory
+./ssl.sh
+```
 - specify your postgres host in the file:  investio/docker/dev/docker_compose.yml
   - define env variable POSTGRES_HOST, default is localhost
 
@@ -103,6 +108,13 @@ docker-compose up -d
 
 # to stop and prune application
 docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker volume prune -f
+```
+
+* Generate mock user data after starting application
+```sh
+cd packages/scripts # from root investio directory
+# generate mock data:  runs for 1 - 2 mins 
+node index.js
 ```
 
 ## Usage
