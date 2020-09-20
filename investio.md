@@ -64,14 +64,12 @@ git clone git@github.com:invest-io/investio.git
 cd investio
 lerna bootstrap
 ```
-* Create database and generate mock_data + ssl certificates
+* Create database and generate mock_data
 ```sh
 npm run dkcu:db
 cd packages/scripts
 # generate mock data:  runs for 1 - 2 mins 
 node index.js
-# generate ssl certificates
-./ssl.sh
 ```
 * Start project:
 ```sh
