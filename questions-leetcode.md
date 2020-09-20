@@ -19,18 +19,18 @@
 
 ## 09/13/2020 Linked List / Tree
   - [e_reverse_ll](https://leetcode.com/problems/reverse-linked-list/)
-  - [e_palindrome_ll] (https://leetcode.com/problems/palindrome-linked-list/)
-  - [e_merge_ll] (https://leetcode.com/problems/merge-two-sorted-lists/)
-  - [m_copy_ll] (https://leetcode.com/problems/copy-list-with-random-pointer/)
-  - [m_add_2_nums] (https://leetcode.com/problems/add-two-numbers-ii/)
-  - [m_reverse_ll] (https://leetcode.com/problems/reverse-linked-list-ii/)
-  - [m_sort_ll] (https://leetcode.com/problems/sort-list/)
-  - [m_reorder_ll] (https://leetcode.com/problems/reorder-list/)
-  - [e_invert_bt] (https://leetcode.com/problems/invert-binary-tree/)
-  - [e_diameter_bt] (https://leetcode.com/problems/diameter-of-binary-tree/)
-  - [e_range_sum_bst] (https://leetcode.com/problems/range-sum-of-bst/)
-  - [m_bt_right_side] (https://leetcode.com/problems/binary-tree-right-side-view/)
-  - [m_bt_vertical_order] (https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)
+  - [e_palindrome_ll](https://leetcode.com/problems/palindrome-linked-list/)
+  - [e_merge_ll](https://leetcode.com/problems/merge-two-sorted-lists/)
+  - [m_copy_ll](https://leetcode.com/problems/copy-list-with-random-pointer/)
+  - [m_add_2_nums](https://leetcode.com/problems/add-two-numbers-ii/)
+  - [m_reverse_ll](https://leetcode.com/problems/reverse-linked-list-ii/)
+  - [m_sort_ll](https://leetcode.com/problems/sort-list/)
+  - [m_reorder_ll](https://leetcode.com/problems/reorder-list/)
+  - [e_invert_bt](https://leetcode.com/problems/invert-binary-tree/)
+  - [e_diameter_bt](https://leetcode.com/problems/diameter-of-binary-tree/)
+  - [e_range_sum_bst](https://leetcode.com/problems/range-sum-of-bst/)
+  - [m_bt_right_side](https://leetcode.com/problems/binary-tree-right-side-view/)
+  - [m_bt_vertical_order](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)
 
 ## 09/20/2020 Depth First / Breadth First Search / Heap
 
