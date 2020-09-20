@@ -62,10 +62,43 @@ git clone git@github.com:invest-io/investio.git
 cd investio
 lerna bootstrap
 ```
-* Start project:
+* Create database and generate mock_data
 ```sh
 npm run dkcu:db
+cd packages/scripts
+# generate mock data:  runs for 1 - 2 mins 
+node index.js
+```
+* Start project:
+```sh
+# change back to root investio directory
 lerna run start
+```
+### Docker
+
+* Clone repo to your local machine:
+```sh
+git clone git@github.com:invest-io/investio.git
+```
+* Create images for backend and frontend
+```sh
+cd packages/backend
+docker build -t docker.pkg.github.com/dev-grande/investio/investio-backend:latest .
+
+cd ../frontend  # specify the host of your backend in the build arg [BACKEND_HOST], default is localhost
+docker build --build-arg BACKEND_HOST=0.0.0.0 -t docker.pkg.github.com/dev-grande/investio/investio-frontend:latest .
+```
+
+- specify your postgres host in the file:  investio/docker/dev/docker_compose.yml
+  - define env variable POSTGRES_HOST, default is localhost
+
+* Run docker application
+```sh
+cd docker/dev # from root investio directory
+docker-compose up -d 
+
+# to stop and prune application
+docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker volume prune -f
 ```
 
 ## Usage
