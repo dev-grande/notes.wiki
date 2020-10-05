@@ -2,12 +2,13 @@
   <img src="https://drive.google.com/uc?export=view&id=1z9_X5uvEfuPqrVxRbAWlLlviN9PdhcCp" alt="div_graphs" width="300px"/>
 </p>
 
+[divgraphs.diana-grande.com](divgraphs.diana-grande.com)
 https://dev-divgraphs.diana-grande.com/
 
 ## Table of Contents
 
 * [Background](#background)
-  * TODO - tech stack
+  * tech stack
   * frontend
   * backend
   * flow diagram
@@ -91,7 +92,7 @@ cd ../frontend  # specify the host of your backend in the build arg [BACKEND_HOS
 docker build --build-arg BACKEND_HOST=0.0.0.0 -t docker.pkg.github.com/dev-grande/investio/investio-frontend:latest .
 ```
 
-* Generate ssl certificates
+* Move ssl certificates to project
 ```sh
 cd packages/scripts  # from root investio directory
 ./ssl.sh
@@ -276,21 +277,19 @@ The login flow starts on the "Login" page, where you can redirect to the "Regist
 #### Follow instructions from [Development](#development) section to set up machine
 > In addition download the following dependences
 * `git`
-* `mkcert`
+* `certbot`
 
+* Run the setup script (location: investio/packages/scripts/vm_init.sh) upon VM creation to install the necessary dependencies for the project
+> For line 33 of the script replace example.com with the domain used, in this case it is divgraphs.diana-grande.com.
+```sh
+./vm_int.sh
+```
 ### HTTP and HTTPS Setup
 
-* Setup your ssl certificates in the /nginx/certs folder using mkcert
+* Run ssl script (location: investio/packages/scripts/ssl.sh) to copy ssl created in the init script to the docker folder
+> Change the domain name on line 4 and 5 to the domain name used before running
 ```sh
-cd /nginx/certs
-mkcert -install
-mkcert localhost
+./ssl.sh
 ```
 
-* Run docker application using docker compose
-```sh
-# start
-docker-compose -f docker-compose.yml up --build -d
-# stop
-docker-compose -f docker-compose.yml down -v --rmi local
-```
+* Follow Docker instructions to run application on the VM using Docker
