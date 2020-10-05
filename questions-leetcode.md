@@ -35,7 +35,28 @@
   - [m_bt_vertical_order](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)
 
 ## 09/20/2020 Depth First / Breadth First Search / Heap
+ - [e_symmetric_tree](https://leetcode.com/problems/symmetric-tree/)
+ - [e_path_sum](https://leetcode.com/problems/path-sum/)
+ - [e_min_depth_bt](https://leetcode.com/problems/minimum-depth-of-binary-tree/)
+ - [m_num_islands](https://leetcode.com/problems/number-of-islands/)
+ - [m_rotting_oranges](https://leetcode.com/problems/rotting-oranges/)
+ - [e_kth_largest_stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/)
+ - [m_k_closest_origin](https://leetcode.com/problems/k-closest-points-to-origin/)
+ - [m_k_freq_words](https://leetcode.com/problems/top-k-frequent-words/)
+ - [m_kth_largest_array](https://leetcode.com/problems/kth-largest-element-in-an-array/)
 
 ## 09/27/2020 Stack / Queue / Two Pointer
+ - [e_min_stack](https://leetcode.com/problems/min-stack/)
+ - [m_flatten_nest_iter](https://leetcode.com/problems/flatten-nested-list-iterator/)
+ - [m_bs_tree_iter](https://leetcode.com/problems/binary-search-tree-iterator/)
+ - [m_daily_temp](https://leetcode.com/problems/daily-temperatures/)
+ - [m_simplify_path](https://leetcode.com/problems/simplify-path/)
+ - [m_task_sched](https://leetcode.com/problems/task-scheduler/)
+ - [m_circ_queue](https://leetcode.com/problems/design-circular-queue/)
+ - [m_strstr](https://leetcode.com/problems/implement-strstr/)
+ - [m_intrvl_intersections](https://leetcode.com/problems/interval-list-intersections/)
+ - [m_min_subarray](https://leetcode.com/problems/minimum-size-subarray-sum/)
+ - [m_duplicate_num](https://leetcode.com/problems/find-the-duplicate-number/)
+ - [e_move_zeros](https://leetcode.com/problems/move-zeroes/)
 
 ## Todo Sort / Sliding Window / Recursion / Memoization / Hash Table / Graphs
